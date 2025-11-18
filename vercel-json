@@ -1,0 +1,24 @@
+{
+  "rewrites": [
+    {
+      "source": "/nexa-fidc-investimento-com-impacto",
+      "destination": "https://nexa-fidc.vercel.app"
+    },
+    {
+      "source": "/v8-digital-credito-consignado",
+      "destination": "https://v8-digital.vercel.app"
+    },
+    {
+      "source": "/fundo-rocha-opcoes",
+      "destination": "https://rocha-opcoes.vercel.app"
+    },
+    {
+      "source": "/fundo-rocha-opcoes-internacionais",
+      "destination": "https://rocha-internacional.vercel.app"
+    },
+    {
+      "source": "/",
+      "destination": "/fundo-rocha-opcoes"
+    }
+  ]
+}
